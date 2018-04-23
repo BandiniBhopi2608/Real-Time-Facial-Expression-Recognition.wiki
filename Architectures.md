@@ -1,0 +1,5 @@
+## Convolutional Neural Network (CNN)
+Convolution neutral network(CNN) is a new type of neural networks, it is a combination of traditional artificial neural network and deep learning technology. Typical convolutional neural network contains an input layer, some convolutional layers, dense (aka fully connected) layers and finally output layer. These layers are linearly stacked sequentially.To train our model we used **Fer2013** dataset which is from a Kaggle Facial Expression Recognition Challenge. It comprises of 35887
+pre-cropped, 48-by-48-pixel grayscale images of faces each labeled with one of the 7 emotion classes: anger, disgust, fear, happiness, sadness, surprise, and neutral. We built convolution model with 7 convolution layers as follows : 2 Sequential convolutional layer -> Max-pooling -> 2 Sequential convolutional layer -> Max-pooling -> 3 Sequential convolutional layer ->
+Max-pooling -> 2 Sequential Dense layer -> softmax output.
+![CNN Model Architecture](https://github.com/BandiniBhopi2608/Real-Time-Facial-Expression-Recognition/blob/master/Images/mynetarch.png)
