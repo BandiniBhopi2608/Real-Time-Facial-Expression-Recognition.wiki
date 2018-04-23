@@ -22,5 +22,5 @@ human emotions.
 
 A typical human expression recognition system has three phases: face detection, feature extraction
 and expression classification. Face detection is performed by calculating face coordinates. In this project for feature
-extraction and expression classification we have used three approaches, one is **convolutional**
-**neural network (CNN)** which is a type of deep neural network. Other two are shallow neural networks **Fisherfaces** and **Linear Support Vector Machine (SVM)**.
+extraction and expression classification we have used **convolutional**
+**neural network (CNN)** which is a type of deep neural network.
